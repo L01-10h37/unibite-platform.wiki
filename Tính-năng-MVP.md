@@ -9,7 +9,7 @@
 
 <td width="30%" valign="top">
 
-### MVP Feature Navigation
+### MVP Feature:
 
 * [Đăng ký / Đăng nhập](#21-đăng-kýđăng-nhập)
 * [Đánh giá cửa hàng / món ăn](#22-đánh-giá-cửa-hàngmón-ăn)
