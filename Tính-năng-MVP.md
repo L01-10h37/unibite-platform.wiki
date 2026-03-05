@@ -103,4 +103,11 @@ _**Why MVP: Tính năng này giúp tăng mức độ tương tác của người
 Tính năng quản lý đơn hàng cho phép các cửa hàng theo dõi và xử lý các đơn đặt món từ người mua thông qua ứng dụng.
 
 _**Why MVP: Tính năng quản lý đơn hàng giúp cửa hàng dễ dàng xử lý các đơn đặt món từ sinh viên và đảm bảo quá trình giao nhận diễn ra minh bạch và hiệu quả. Điều này giúp giảm tình trạng nhận đơn nhưng giao trễ hoặc bỏ đơn, một vấn đề phổ biến trong các nhóm đặt đồ ăn trên mạng xã hội.**_
+***
+# Danh mục điều hướng
+* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
+* [Market Reserch](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
+* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
+* [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 
+***
