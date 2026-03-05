@@ -23,6 +23,7 @@ MVP Feature:
 </td>
 </tr>
 </table>
+
 ## 2. MVP Features
 
 Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải quyết các vấn đề chính mà sinh viên gặp phải khi tìm kiếm và đặt đồ ăn trong ký túc xá. Các tính năng được lựa chọn nhằm cung cấp giá trị cốt lõi cho người dùng trong khi vẫn giữ chi phí và độ phức tạp phát triển ở mức hợp lý.
