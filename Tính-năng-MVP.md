@@ -3,6 +3,7 @@
 
 ## 2. MVP Features
 ### 2.1. Đăng ký/Đăng nhập
+Cho phép người dùng tạo tài khoản và đăng nhập bằng số điện thoại 
 ### 2.2. Đánh giá cửa hàng
 ### 2.3. Tìm kiếm và phân loại
 ### 2.4. Hồ sơ quán ăn 
