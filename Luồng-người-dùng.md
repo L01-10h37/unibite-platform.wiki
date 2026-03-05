@@ -25,6 +25,21 @@ D --> E[Xem hình ảnh món ăn]
 E --> F[Chọn xem chi tiết]
 F --> G[Chuyển đến hồ sơ quán hoặc món ăn]
 ```
+## 3. Tìm kiếm và phân loại quán ăn
+```mermaid
+flowchart TD
+A[Người dùng mở ứng dụng] --> B[Chọn chức năng Search]
+B --> C[Nhập từ khóa]
+C --> D[Hệ thống hiển thị danh sách quán]
+D --> E[Áp dụng bộ lọc]
+E --> F[Lọc theo giá]
+E --> G[Lọc theo loại món]
+E --> H[Lọc theo rating]
+F --> I[Chọn quán]
+G --> I
+H --> I
+I --> J[Xem hồ sơ quán]
+```
 ## 2. Đặt đồ ăn
 ```mermaid
 flowchart TD
