@@ -59,12 +59,16 @@ Hệ thống sẽ hiển thị bảng xếp hạng các quán ăn dựa trên c�
 * Quán ăn mới được nhiều người quan tâm
 
 _**Why MVP: Xếp hạng giúp sinh viên nhanh chóng tìm được các quán ăn đáng tin cậy mà không cần đọc quá nhiều đánh giá.**_
+### 2.8. NewFeed
+
+Trang NewFeed hiển thị gợi ý món ăn/cửa hàng đang theo dõi hoặc phù hợp, các review nổi bật của người dùng.
+Why MVP:
+Tính năng này giúp tăng mức độ tương tác của người dùng.
 
 ### 2.6. Đặt đồ ăn
 
 Ứng dụng cho phép sinh viên đặt món trực tiếp từ các quán ăn trong hệ thống và theo dõi trạng thái đơn hàng.
 
 **_Why MVP: Giúp sinh viên tiết kiệm thời gian và thuận tiện hơn khi đặt đồ ăn._**
-### 2.8. NewFeed
 ### 2.9. Cổng thanh toán online
 
