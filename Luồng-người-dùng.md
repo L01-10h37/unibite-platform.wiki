@@ -15,7 +15,16 @@ I --> E
 F -->|OTP hết hạn| J[Yêu cầu OTP mới]
 J --> D
 ```
-
+## 2. Xem NewFeed
+```mermaid
+flowchart TD
+A[Người dùng đăng nhập] --> B[Mở trang NewFeed]
+B --> C[Hệ thống hiển thị bài đăng]
+C --> D[Xem bài đăng của quán]
+D --> E[Xem hình ảnh món ăn]
+E --> F[Chọn xem chi tiết]
+F --> G[Chuyển đến hồ sơ quán hoặc món ăn]
+```
 ## 2. Đặt đồ ăn
 ```mermaid
 flowchart TD
