@@ -59,10 +59,10 @@ Dựa trên các "Pain Points" từ thực tế, chúng tôi xác định các c
 
 ## 5. Danh mục điều hướng (Navigation)
 
-* [Project Overview](Project-Overview)
-* [Business Canvas](Business-Canvas)
-* [MVP Features](MVP-Features)
-* [User Flows](User-Flows)
+* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
+* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
+* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
+* [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 
 ---
 *Cập nhật lần cuối: 04/03/2026*
