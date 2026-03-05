@@ -15,3 +15,22 @@ I --> E
 F -->|OTP expired| J[Request new OTP]
 J --> D
 ```
+
+## 2. Đặt đồ ăn
+```mermaid
+flowchart TD
+A[User logs into the app] --> B[Open NewFeed / Search]
+B --> C[Select restaurant or food post]
+C --> D[View restaurant profile]
+D --> E[Browse menu]
+E --> F[Select food item]
+F --> G[Add item to cart]
+G --> H[Open cart]
+H --> I[Review order]
+I --> J[Confirm order]
+J --> K[System sends order to seller]
+K --> L[Seller accepts order]
+L --> M[Order preparing]
+M --> N[Order delivering]
+N --> O[Order completed]
+```
