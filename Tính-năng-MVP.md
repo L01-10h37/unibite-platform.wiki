@@ -1,24 +1,24 @@
 ## 1. Impact and Effort Matrix
 <table>
 <tr>
-<td width="70%">
+<td width="70%" valign="top">
 
-<img width="300%" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
+<img width="100%" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
 
 </td>
 
-<td width="30%">
+<td width="30%" valign="top">
 
-MVP Feature:
-* Đăng ký/Đăng nhập
-* Đánh giá cửa hàng/món ăn
-* Tìm kiếm và phân loại
-* Hồ sơ quán ăn 
-* Xếp hạng quán ăn
-* NewFeed
-* Đặt đồ ăn
-* Quản lý đơn hàng
+### MVP Feature Navigation
 
+* [Đăng ký / Đăng nhập](#21-đăng-kýđăng-nhập)
+* [Đánh giá cửa hàng / món ăn](#22-đánh-giá-cửa-hàngmón-ăn)
+* [Tìm kiếm và phân loại](#23-tìm-kiếm-và-phân-loại)
+* [Hồ sơ quán ăn](#24-hồ-sơ-quán-ăn)
+* [Xếp hạng quán ăn](#25-xếp-hạng-quán-ăn)
+* [NewFeed](#26-newfeed)
+* [Đặt đồ ăn](#27-đặt-đồ-ăn)
+* [Quản lý đơn hàng](#28-quản-lý-đơn-hàng)
 
 </td>
 </tr>
