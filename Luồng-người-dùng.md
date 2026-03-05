@@ -51,7 +51,18 @@ E --> F[Xem đánh giá]
 F --> G[Chọn đặt món]
 ```
 ## 5. Xem bảng xếp hạng quán ăn
-## 2. Đặt đồ ăn
+```mermaid
+flowchart TD
+A[Người dùng mở mục Ranking] --> B[Hệ thống hiển thị bảng xếp hạng]
+B --> C[Top quán ăn rating cao]
+B --> D[Quán phổ biến trong tuần]
+B --> E[Quán mới nổi]
+C --> F[Chọn quán]
+D --> F
+E --> F
+F --> G[Xem hồ sơ quán]
+```
+## 6. Đặt đồ ăn
 ```mermaid
 flowchart TD
 A[Người dùng đăng nhập] --> B[Mở NewFeed / Search]
@@ -68,6 +79,32 @@ K --> L[Người bán xác nhận đơn]
 L --> M[Đang chuẩn bị]
 M --> N[Đang giao]
 N --> O[Hoàn thành đơn hàng]
+```
+## 7. Viết đánh giá quán ăn
+```mermaid
+flowchart TD
+A[Người dùng mở trang quán] --> B[Chọn Write Review]
+B --> C[Chọn số sao]
+C --> D[Viết nội dung đánh giá]
+D --> E[Tải lên ảnh hoặc video]
+E --> F[Nhập thời gian giao hàng]
+F --> G[Gửi đánh giá]
+G --> H[Hệ thống đăng review]
+H --> I[Review hiển thị trên hồ sơ quán và NewFeed]
+```
+## 8. Quản lý đơn hàng (Người bán)
+```mermaid
+flowchart TD
+A[Người bán đăng nhập] --> B[Mở trang Order Management]
+B --> C[Xem danh sách đơn]
+C --> D[Chọn một đơn hàng]
+D --> E{Xử lý đơn}
+E --> F[Xác nhận đơn]
+E --> G[Hủy đơn]
+F --> H[Cập nhật trạng thái Preparing]
+H --> I[Cập nhật trạng thái Delivering]
+I --> J[Hoàn thành đơn]
+J --> K[Người mua nhận được thông báo]
 ```
 ***
 # Danh mục điều hướng
