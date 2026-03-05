@@ -15,7 +15,7 @@ I --> E
 F -->|OTP hết hạn| J[Yêu cầu OTP mới]
 J --> D
 ```
-## 2. Xem NewFeed
+## 2. NewFeed
 ```mermaid
 flowchart TD
 A[Người dùng đăng nhập] --> B[Mở trang NewFeed]
