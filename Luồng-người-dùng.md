@@ -110,6 +110,6 @@ J --> K[Người mua nhận được thông báo]
 # Danh mục điều hướng
 * [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
 * [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
-* [Business-Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
+* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
 * [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
 ***
