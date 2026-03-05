@@ -11,7 +11,7 @@
 
 <td width="30%" valign="top">
 
-### MVP Feature:
+### MVP Features:
 
 * [Đăng ký / Đăng nhập](#21-đăng-kýđăng-nhập)
 * [Đánh giá cửa hàng / món ăn](#22-đánh-giá-cửa-hàngmón-ăn)
@@ -21,7 +21,7 @@
 * [NewFeed](#26-newfeed)
 * [Đặt đồ ăn](#27-đặt-đồ-ăn)
 * [Quản lý đơn hàng](#28-quản-lý-đơn-hàng)
-### Future Feature:
+### Future Features:
 
 * FoodMap
 * Cổng thanh toán
