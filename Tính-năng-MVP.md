@@ -1,6 +1,15 @@
 ## 1. Impact and Effort Matrix
 <img width="903" height="674" alt="image" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
 
+| **MVP Features** | **Future Features** |
+|---|---|
+| Đăng ký / Đăng nhập (SMS OTP) | NewFeed gợi ý món ăn |
+| Tìm kiếm và phân loại quán/món ăn | Cổng thanh toán online |
+| Hồ sơ quán ăn | FoodMap |
+| Đánh giá và review quán ăn | Hệ thống gợi ý món ăn |
+| Xếp hạng quán ăn | Khuyến mãi / voucher |
+| Đặt đồ ăn | Theo dõi giao hàng realtime |
+| Quản lý đơn hàng | Chia sẻ quán ăn với bạn bè |
 ## 2. MVP Features
 
 Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải quyết các vấn đề chính mà sinh viên gặp phải khi tìm kiếm và đặt đồ ăn trong ký túc xá. Các tính năng được lựa chọn nhằm cung cấp giá trị cốt lõi cho người dùng trong khi vẫn giữ chi phí và độ phức tạp phát triển ở mức hợp lý.
