@@ -14,14 +14,13 @@ Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá
 Đánh giá có thể được phản hồi từ cửa hàng và người dùng khác, có số phiếu đồng tình và không đồng tình như trên reddit 
 ### 2.3. Tìm kiếm và phân loại
 Cho phép sinh viên tìm kiếm quán ăn theo:
+* Tên quán
+* Loại món ăn (cơm, bún, trà sữa…)
+* Giá tiền
+* Khu vực
+* Rating
 
-Tên quán
-
-Loại món ăn (cơm, bún, trà sữa…)
-
-Giá tiền
-
-Rating
+Why MVP: Giải quyết pain point lớn nhất: Facebook không tối ưu tìm kiếm đồ ăn.
 ### 2.4. Hồ sơ quán ăn 
 ### 2.5. Xếp hạng quán ăn
 ### 2.6. FoodMap
