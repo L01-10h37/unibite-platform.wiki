@@ -17,13 +17,15 @@ _**Why MVP: Đăng ký và đăng nhập bằng số điện thoại đảm bả
 ### 2.2. Đánh giá cửa hàng
 
 
-Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá bao gồm:
-* Số sao
-* Văn bản
-* Ảnh/video
-* Thời gian giao hàng
+Người dùng có thể đánh giá chất lượng của một cửa hàng sau khi trải nghiệm dịch vụ. Mỗi đánh giá có thể bao gồm:
+* Số sao (rating từ 1 đến 5)
+* Nội dung văn bản
+* Ảnh hoặc video về món ăn
+* Thời gian giao hàng thực tế
 
 Đánh giá có thể được phản hồi từ cửa hàng và người dùng khác, có số phiếu đồng tình và không đồng tình như trên reddit 
+
+
 ### 2.3. Tìm kiếm và phân loại
 Cho phép sinh viên tìm kiếm quán ăn theo:
 * Tên quán
