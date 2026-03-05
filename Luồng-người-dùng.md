@@ -3,16 +3,16 @@
 ## 1. Đăng ký/Đăng nhập
 ```mermaid
 flowchart TD
-A[User opens the mobile app] --> B[Login / Register screen]
-B --> C[Enter phone number]
-C --> D[System sends OTP via SMS]
-D --> E[User enters OTP]
-E --> F{Is OTP valid?}
-F -->|Yes| G[User authenticated]
-G --> H[Redirect to Home / NewFeed]
-F -->|No| I[Show error message]
+A[Người dùng mở ứng dụng] --> B[Màn hình Đăng nhập / Đăng ký]
+B --> C[Nhập số điện thoại]
+C --> D[Hệ thống gửi OTP qua SMS]
+D --> E[Người dùng nhập OTP]
+E --> F{OTP hợp lệ?}
+F -->|Có| G[Xác thực thành công]
+G --> H[Chuyển đến trang Home / NewFeed]
+F -->|Không| I[Hiển thị lỗi]
 I --> E
-F -->|OTP expired| J[Request new OTP]
+F -->|OTP hết hạn| J[Yêu cầu OTP mới]
 J --> D
 ```
 
