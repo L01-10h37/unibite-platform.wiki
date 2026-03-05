@@ -25,6 +25,8 @@ Người dùng có thể đánh giá chất lượng của một cửa hàng sau
 
 Đánh giá có thể được phản hồi từ cửa hàng và người dùng khác, có số phiếu đồng tình và không đồng tình như trên reddit 
 
+_**Why MVP: Tính năng này tạo ra sự minh bạch về chất lượng quán ăn và giúp sinh viên tránh các cửa hàng có chất lượng kém.**_
+
 
 ### 2.3. Tìm kiếm và phân loại
 Cho phép sinh viên tìm kiếm quán ăn theo:
