@@ -7,8 +7,16 @@ Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải q
 
 
 ### 2.1. Đăng ký/Đăng nhập
-Cho phép người dùng tạo tài khoản và đăng nhập bằng số điện thoại. Xác thực qua SMS
+Hệ thống cho phép người dùng tạo tài khoản và đăng nhập bằng số điện thoại. Người dùng sẽ xác thực tài khoản thông qua mã OTP được gửi qua SMS.
+Chức năng này giúp:
+* Xác định danh tính người dùng
+* Ngăn chặn spam hoặc đánh giá giả
+* Lưu trữ lịch sử hoạt động của người dùng
+Why MVP:
+Đăng ký và đăng nhập bằng số điện thoại đảm bảo mỗi đánh giá đều gắn với một tài khoản người dùng, và thông tin dùng để phục vụ cho chức năng đặt đồ ăn
 ### 2.2. Đánh giá cửa hàng
+
+
 Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá bao gồm:
 * Số sao
 * Văn bản
