@@ -6,7 +6,8 @@
 ### 2.2. Đánh giá cửa hàng
 ### 2.3. Tìm kiếm và phân loại
 ### 2.4. Hồ sơ quán ăn 
+### 2.6. Xếp hạng quán ăn
+### 2.7. FoodMap
 ### 2.5. Đặt đồ ăn
 ### 2.6. NewFeed
-### 2.7. FoodMap
 
