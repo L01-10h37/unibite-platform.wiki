@@ -40,6 +40,17 @@ G --> I
 H --> I
 I --> J[Xem hồ sơ quán]
 ```
+## 4. Xem hồ sơ quán ăn
+```mermaid
+flowchart TD
+A[Người dùng chọn một quán] --> B[Mở trang hồ sơ quán]
+B --> C[Xem thông tin quán]
+C --> D[Xem hình ảnh]
+D --> E[Xem menu]
+E --> F[Xem đánh giá]
+F --> G[Chọn đặt món]
+```
+## 5. Xem bảng xếp hạng quán ăn
 ## 2. Đặt đồ ăn
 ```mermaid
 flowchart TD
