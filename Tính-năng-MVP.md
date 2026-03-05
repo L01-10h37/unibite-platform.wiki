@@ -10,6 +10,7 @@ Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá
 * Văn bản
 * Ảnh/video
 * Thời gian giao hàng
+Đánh giá có thể được phản hồi từ cửa hàng và người dùng khác, có số phiếu đồng tình và không đồng tình như trên reddit 
 ### 2.3. Tìm kiếm và phân loại
 Cho phép sinh viên tìm kiếm quán ăn theo:
 
