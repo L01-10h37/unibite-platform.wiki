@@ -1,5 +1,13 @@
 ## 1. Impact and Effort Matrix
-<img width="903" height="674" alt="image" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
+<table>
+<tr>
+<td width="50%">
+
+<img width="100%" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
+
+</td>
+
+<td width="50%">
 
 | **MVP Features** | **Future Features** |
 |---|---|
@@ -10,6 +18,10 @@
 | Xếp hạng quán ăn | Khuyến mãi / voucher |
 | Đặt đồ ăn | Theo dõi giao hàng realtime |
 | Quản lý đơn hàng | Chia sẻ quán ăn với bạn bè |
+
+</td>
+</tr>
+</table>
 ## 2. MVP Features
 
 Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải quyết các vấn đề chính mà sinh viên gặp phải khi tìm kiếm và đặt đồ ăn trong ký túc xá. Các tính năng được lựa chọn nhằm cung cấp giá trị cốt lõi cho người dùng trong khi vẫn giữ chi phí và độ phức tạp phát triển ở mức hợp lý.
