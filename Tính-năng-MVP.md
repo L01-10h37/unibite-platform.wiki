@@ -4,3 +4,8 @@
 ## 2. MVP Features
 
 ### 2.1. Đánh giá cửa hàng
+### 2.2. Tìm kiếm và phân loại
+### 2.3. Hồ sơ quán ăn 
+### 2.4. Đặt đồ ăn
+### 2.5. Đăng ký/Đăng nhập
+
