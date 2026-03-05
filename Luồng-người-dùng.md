@@ -19,20 +19,20 @@ J --> D
 ## 2. Đặt đồ ăn
 ```mermaid
 flowchart TD
-A[User logs into the app] --> B[Open NewFeed / Search]
-B --> C[Select restaurant or food post]
-C --> D[View restaurant profile]
-D --> E[Browse menu]
-E --> F[Select food item]
-F --> G[Add item to cart]
-G --> H[Open cart]
-H --> I[Review order]
-I --> J[Confirm order]
-J --> K[System sends order to seller]
-K --> L[Seller accepts order]
-L --> M[Order preparing]
-M --> N[Order delivering]
-N --> O[Order completed]
+A[Người dùng đăng nhập] --> B[Mở NewFeed / Search]
+B --> C[Chọn quán ăn hoặc bài đăng]
+C --> D[Xem hồ sơ quán]
+D --> E[Xem menu]
+E --> F[Chọn món ăn]
+F --> G[Thêm vào giỏ hàng]
+G --> H[Mở giỏ hàng]
+H --> I[Kiểm tra đơn hàng]
+I --> J[Xác nhận đặt món]
+J --> K[Hệ thống gửi đơn đến người bán]
+K --> L[Người bán xác nhận đơn]
+L --> M[Đang chuẩn bị]
+M --> N[Đang giao]
+N --> O[Hoàn thành đơn hàng]
 ```
 ***
 # Danh mục điều hướng
