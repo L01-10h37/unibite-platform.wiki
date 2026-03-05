@@ -9,15 +9,7 @@
 
 <td width="25%">
 
-| **MVP Features** | **Future Features** |
-|---|---|
-| Đăng ký / Đăng nhập (SMS OTP) | NewFeed gợi ý món ăn |
-| Tìm kiếm và phân loại quán/món ăn | Cổng thanh toán online |
-| Hồ sơ quán ăn | FoodMap |
-| Đánh giá và review quán ăn | Hệ thống gợi ý món ăn |
-| Xếp hạng quán ăn | Khuyến mãi / voucher |
-| Đặt đồ ăn | Theo dõi giao hàng realtime |
-| Quản lý đơn hàng | Chia sẻ quán ăn với bạn bè |
+đâsdsad
 
 </td>
 </tr>
