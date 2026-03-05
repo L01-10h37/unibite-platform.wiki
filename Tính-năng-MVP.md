@@ -19,7 +19,10 @@
 * [NewFeed](#26-newfeed)
 * [Đặt đồ ăn](#27-đặt-đồ-ăn)
 * [Quản lý đơn hàng](#28-quản-lý-đơn-hàng)
+### Future Feature:
 
+* FoodMap
+* Cổng thanh toán
 </td>
 </tr>
 </table>
