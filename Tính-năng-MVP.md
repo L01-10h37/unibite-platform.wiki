@@ -7,6 +7,15 @@ Cho phép người dùng tạo tài khoản và đăng nhập bằng số điệ
 ### 2.2. Đánh giá cửa hàng
 Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá bao gồm(Số sao, văn bản, ảnh/video, thời gian giao hàng)
 ### 2.3. Tìm kiếm và phân loại
+Cho phép sinh viên tìm kiếm quán ăn theo:
+
+Tên quán
+
+Loại món ăn (cơm, bún, trà sữa…)
+
+Giá tiền
+
+Rating
 ### 2.4. Hồ sơ quán ăn 
 ### 2.5. Xếp hạng quán ăn
 ### 2.6. FoodMap
