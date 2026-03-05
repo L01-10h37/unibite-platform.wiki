@@ -47,8 +47,19 @@ Mỗi quán ăn sẽ có một trang hồ sơ riêng hiển thị các thông ti
 * Điểm đánh giá trung bình
 * Các đánh giá từ người dùng
 
-Why MVP: Hồ sơ quán hiển thị thông tin của quán, giúp người mua dễ dàng so sánh và lựa chọn quán ăn, theo dõi.
+_**Why MVP: Hồ sơ quán hiển thị thông tin của quán, giúp người mua dễ dàng so sánh và lựa chọn quán ăn, theo dõi.**_
 ### 2.5. Xếp hạng quán ăn
+Hệ thống sẽ hiển thị bảng xếp hạng các quán ăn dựa trên các tiêu chí như:
+* Điểm đánh giá trung bình
+* Số lượng đánh giá
+* Mức độ phổ biến của quán
+Ứng dụng có thể hiển thị các danh sách như:
+* Top quán ăn được đánh giá cao nhất
+* Quán ăn phổ biến trong tuần
+* Quán ăn mới được nhiều người quan tâm
+
+_**Why MVP: Xếp hạng giúp sinh viên nhanh chóng tìm được các quán ăn đáng tin cậy mà không cần đọc quá nhiều đánh giá.**_
+
 ### 2.6. FoodMap
 ### 2.7. Đặt đồ ăn
 ### 2.8. NewFeed
