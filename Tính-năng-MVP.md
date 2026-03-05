@@ -3,7 +3,6 @@
 <tr>
 <td width="70%" valign="top">
 
-<img width="100%" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
 <img width="100%" src="https://github.com/user-attachments/assets/58d5fb0f-779a-4b25-ae6e-d4e7e3207777" />
 
 </td>
