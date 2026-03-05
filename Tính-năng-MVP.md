@@ -2,6 +2,10 @@
 <img width="903" height="674" alt="image" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
 
 ## 2. MVP Features
+
+Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải quyết các vấn đề chính mà sinh viên gặp phải khi tìm kiếm và đặt đồ ăn trong ký túc xá. Các tính năng được lựa chọn nhằm cung cấp giá trị cốt lõi cho người dùng trong khi vẫn giữ chi phí và độ phức tạp phát triển ở mức hợp lý.
+
+
 ### 2.1. Đăng ký/Đăng nhập
 Cho phép người dùng tạo tài khoản và đăng nhập bằng số điện thoại. Xác thực qua SMS
 ### 2.2. Đánh giá cửa hàng
@@ -22,7 +26,6 @@ Cho phép sinh viên tìm kiếm quán ăn theo:
 
 Why MVP: Giải quyết pain point lớn nhất: Facebook không tối ưu tìm kiếm đồ ăn.
 
-Minimum Viable Product (MVP) của hệ thống tập trung vào việc giải quyết các vấn đề chính mà sinh viên gặp phải khi tìm kiếm và đặt đồ ăn trong ký túc xá. Các tính năng được lựa chọn nhằm cung cấp giá trị cốt lõi cho người dùng trong khi vẫn giữ chi phí và độ phức tạp phát triển ở mức hợp lý.
 
 ### 2.4. Hồ sơ quán ăn 
 ### 2.5. Xếp hạng quán ăn
