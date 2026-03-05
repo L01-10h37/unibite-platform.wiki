@@ -63,7 +63,8 @@ _**Why MVP: Xếp hạng giúp sinh viên nhanh chóng tìm được các quán 
 ### 2.6. Đặt đồ ăn
 
 Ứng dụng cho phép sinh viên đặt món trực tiếp từ các quán ăn trong hệ thống và theo dõi trạng thái đơn hàng.
-Why MVP: Giúp sinh viên tiết kiệm thời gian và thuận tiện hơn khi đặt đồ ăn.
+
+**_Why MVP: Giúp sinh viên tiết kiệm thời gian và thuận tiện hơn khi đặt đồ ăn._**
 ### 2.8. NewFeed
 ### 2.9. Cổng thanh toán online
 
