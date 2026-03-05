@@ -112,5 +112,4 @@ J --> K[Người mua nhận được thông báo]
 * [Market Reserch](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
 * [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
 * [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
-
 ***
