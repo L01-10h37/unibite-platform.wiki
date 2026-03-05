@@ -1,13 +1,13 @@
 ## 1. Impact and Effort Matrix
 <table>
 <tr>
-<td width="50%">
+<td width="70%">
 
 <img width="100%" src="https://github.com/user-attachments/assets/b2aa1a59-cca0-4112-9e8d-0626a6b363e6" />
 
 </td>
 
-<td width="50%">
+<td width="30%">
 
 | **MVP Features** | **Future Features** |
 |---|---|
