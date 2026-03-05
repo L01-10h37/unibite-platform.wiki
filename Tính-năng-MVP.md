@@ -36,8 +36,7 @@ Cho phép sinh viên tìm kiếm quán ăn theo:
 * Khu vực
 * Rating
 
-Why MVP: Giải quyết pain point lớn nhất: Facebook không tối ưu tìm kiếm đồ ăn.
-
+**_Why MVP: giải quyết việc tìm kiếm đồ ăn trên các nhóm Facebook rất khó do hệ thống tìm kiếm không tối ưu. Tính năng này giúp sinh viên nhanh chóng tìm được quán ăn phù hợp._**
 
 ### 2.4. Hồ sơ quán ăn 
 ### 2.5. Xếp hạng quán ăn
