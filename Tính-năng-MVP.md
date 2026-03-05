@@ -39,6 +39,15 @@ Cho phép sinh viên tìm kiếm quán ăn theo:
 **_Why MVP: Giải quyết việc tìm kiếm đồ ăn trên các nhóm Facebook rất khó do hệ thống tìm kiếm không tối ưu. Tính năng này giúp sinh viên nhanh chóng tìm được quán ăn phù hợp._**
 
 ### 2.4. Hồ sơ quán ăn 
+Mỗi quán ăn sẽ có một trang hồ sơ riêng hiển thị các thông tin quan trọng, cho phép người mua theo dõi như:
+* Tên quán
+* Hình ảnh quán và món ăn
+* Menu và giá các món
+* Khu vực hoặc vị trí
+* Điểm đánh giá trung bình
+* Các đánh giá từ người dùng
+
+Why MVP: Hồ sơ quán hiển thị thông tin của quán, giúp người mua dễ dàng so sánh và lựa chọn quán ăn, theo dõi.
 ### 2.5. Xếp hạng quán ăn
 ### 2.6. FoodMap
 ### 2.7. Đặt đồ ăn
