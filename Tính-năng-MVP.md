@@ -9,7 +9,16 @@
 
 <td width="30%">
 
-đâsdsad
+MVP Feature:
+* Đăng ký/Đăng nhập
+* Đánh giá cửa hàng/món ăn
+* Tìm kiếm và phân loại
+* Hồ sơ quán ăn 
+* Xếp hạng quán ăn
+* NewFeed
+* Đặt đồ ăn
+* Quản lý đơn hàng
+
 
 </td>
 </tr>
@@ -27,7 +36,7 @@ Chức năng này giúp:
 * Lưu trữ lịch sử hoạt động của người dùng
 
 _**Why MVP: Đăng ký và đăng nhập bằng số điện thoại đảm bảo mỗi đánh giá đều gắn với một tài khoản người dùng, và thông tin dùng để phục vụ cho chức năng đặt đồ ăn**_
-### 2.2. Đánh giá cửa hàng
+### 2.2. Đánh giá cửa hàng/món ăn
 
 
 Người dùng có thể đánh giá chất lượng của một cửa hàng sau khi trải nghiệm dịch vụ. Mỗi đánh giá có thể bao gồm:
