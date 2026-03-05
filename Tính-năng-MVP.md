@@ -12,8 +12,8 @@ Chức năng này giúp:
 * Xác định danh tính người dùng
 * Ngăn chặn spam hoặc đánh giá giả
 * Lưu trữ lịch sử hoạt động của người dùng
-Why MVP:
-Đăng ký và đăng nhập bằng số điện thoại đảm bảo mỗi đánh giá đều gắn với một tài khoản người dùng, và thông tin dùng để phục vụ cho chức năng đặt đồ ăn
+
+**Why MVP: Đăng ký và đăng nhập bằng số điện thoại đảm bảo mỗi đánh giá đều gắn với một tài khoản người dùng, và thông tin dùng để phục vụ cho chức năng đặt đồ ăn**
 ### 2.2. Đánh giá cửa hàng
 
 
