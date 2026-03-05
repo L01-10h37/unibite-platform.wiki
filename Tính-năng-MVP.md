@@ -1,4 +1,4 @@
-# MVP FEATURES
+# MVP Features
 
 ## 1. Impact and Effort Matrix
 <table>
