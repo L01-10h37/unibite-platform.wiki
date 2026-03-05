@@ -6,10 +6,10 @@
 Cho phép người dùng tạo tài khoản và đăng nhập bằng số điện thoại. Xác thực qua SMS
 ### 2.2. Đánh giá cửa hàng
 Cho phép người dùng đánh giá chất của một cửa hàng. Đánh giá bao gồm:
-* **Số sao
-* **Văn bản
-* **Ảnh/video
-* **Thời gian giao hàng
+* Số sao
+* Văn bản
+* Ảnh/video
+* Thời gian giao hàng
 ### 2.3. Tìm kiếm và phân loại
 Cho phép sinh viên tìm kiếm quán ăn theo:
 
