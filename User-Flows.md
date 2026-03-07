@@ -38,7 +38,7 @@ G --> I
 H --> I
 I --> J[Xem hồ sơ quán]
 ```
-#4. Xem hồ sơ quán ăn
+# 4. Xem hồ sơ quán ăn
 ```mermaid
 flowchart TD
 A[Người dùng chọn một quán] --> B[Mở trang hồ sơ quán]
@@ -107,10 +107,10 @@ J --> K[Người mua nhận được thông báo]
 ---
 
 # 9. Navigation
-* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
-* [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
-* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
-* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
+* [Project Overview](https://github.com/L01-10h37/unibite-platform/wiki/Project-Overview)
+* [Market Research](https://github.com/L01-10h37/unibite-platform/wiki/Market-Research)
+* [Business Canvas](https://github.com/L01-10h37/unibite-platform/wiki/Business-Canvas)
+* [MVP Features](https://github.com/L01-10h37/unibite-platform/wiki/MVP-Features)
 
 ---
 *Cập nhật lần cuối: 05/03/2026*
