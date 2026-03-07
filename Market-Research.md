@@ -57,10 +57,10 @@ Dựa trên các "Pain Points" từ thực tế, chúng tôi xác định các c
 
 # 5. Navigation
 
-* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
-* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
-* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
-* [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
+* [Project Overview](https://github.com/L01-10h37/unibite-platform/wiki/Project-Overview)
+* [Business Canvas](https://github.com/L01-10h37/unibite-platform/wiki/Business-Canvas)
+* [MVP Features](https://github.com/L01-10h37/unibite-platform/wiki/MVP-Features)
+* [User Flows](https://github.com/L01-10h37/unibite-platform/wiki/User-Flows)
 
 ---
 *Cập nhật lần cuối: 04/03/2026*
