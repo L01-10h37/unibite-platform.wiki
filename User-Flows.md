@@ -1,6 +1,4 @@
-# User Flows
-
-## 1. Đăng ký/Đăng nhập
+# 1. Đăng ký/Đăng nhập
 ```mermaid
 flowchart TD
 A[Người dùng mở ứng dụng] --> B[Màn hình Đăng nhập / Đăng ký]
@@ -15,7 +13,7 @@ I --> E
 F -->|OTP hết hạn| J[Yêu cầu OTP mới]
 J --> D
 ```
-## 2. Xem NewFeed
+# 2. Xem NewFeed
 ```mermaid
 flowchart TD
 A[Người dùng đăng nhập] --> B[Mở trang NewFeed]
@@ -25,7 +23,7 @@ D --> E[Xem hình ảnh món ăn]
 E --> F[Chọn xem chi tiết]
 F --> G[Chuyển đến hồ sơ quán hoặc món ăn]
 ```
-## 3. Tìm kiếm và phân loại quán ăn
+# 3. Tìm kiếm và phân loại quán ăn
 ```mermaid
 flowchart TD
 A[Người dùng mở ứng dụng] --> B[Chọn chức năng Search]
@@ -40,7 +38,7 @@ G --> I
 H --> I
 I --> J[Xem hồ sơ quán]
 ```
-## 4. Xem hồ sơ quán ăn
+#4. Xem hồ sơ quán ăn
 ```mermaid
 flowchart TD
 A[Người dùng chọn một quán] --> B[Mở trang hồ sơ quán]
@@ -50,7 +48,7 @@ D --> E[Xem menu]
 E --> F[Xem đánh giá]
 F --> G[Chọn đặt món]
 ```
-## 5. Xem bảng xếp hạng quán ăn
+# 5. Xem bảng xếp hạng quán ăn
 ```mermaid
 flowchart TD
 A[Người dùng mở mục Ranking] --> B[Hệ thống hiển thị bảng xếp hạng]
@@ -62,7 +60,7 @@ D --> F
 E --> F
 F --> G[Xem hồ sơ quán]
 ```
-## 6. Đặt đồ ăn
+# 6. Đặt đồ ăn
 ```mermaid
 flowchart TD
 A[Người dùng đăng nhập] --> B[Mở NewFeed / Search]
@@ -80,7 +78,7 @@ L --> M[Đang chuẩn bị]
 M --> N[Đang giao]
 N --> O[Hoàn thành đơn hàng]
 ```
-## 7. Viết đánh giá quán ăn
+# 7. Viết đánh giá quán ăn
 ```mermaid
 flowchart TD
 A[Người dùng mở trang quán] --> B[Chọn Write Review]
@@ -92,7 +90,7 @@ F --> G[Gửi đánh giá]
 G --> H[Hệ thống đăng review]
 H --> I[Review hiển thị trên hồ sơ quán và NewFeed]
 ```
-## 8. Quản lý đơn hàng (Người bán)
+# 8. Quản lý đơn hàng (Người bán)
 ```mermaid
 flowchart TD
 A[Người bán đăng nhập] --> B[Mở trang Order Management]
@@ -106,10 +104,14 @@ H --> I[Cập nhật trạng thái Delivering]
 I --> J[Hoàn thành đơn]
 J --> K[Người mua nhận được thông báo]
 ```
-***
-# Danh mục điều hướng
+---
+
+# 9. Danh mục điều hướng
 * [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
 * [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
 * [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
 * [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
-***
+
+---
+*Cập nhật lần cuối: 05/03/2026*
+*Người thực hiện: Nguyễn Phú Vinh*
