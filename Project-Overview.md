@@ -21,10 +21,10 @@ Về lâu dài, ứng dụng hướng tới việc cải thiện trải nghiệm
 ---
 
 # 4. Navigation
-* [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
-* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
-* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
-* [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
+* [Market Research](https://github.com/L01-10h37/unibite-platform/wiki/Market-Research)
+* [Business Canvas](https://github.com/L01-10h37/unibite-platform/wiki/Business-Canvas)
+* [MVP Features](https://github.com/L01-10h37/unibite-platform/wiki/MVP-Features)
+* [User Flows](https://github.com/L01-10h37/unibite-platform/wiki/User-Flows)
 
 ---
 *Cập nhật lần cuối: 05/03/2026*
