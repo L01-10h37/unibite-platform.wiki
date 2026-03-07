@@ -1,40 +1,38 @@
-# Market Research
-
-## 1. Tổng quan (Overview)
+# 1. Overview
 Nghiên cứu này tập trung vào hành vi đặt đồ ăn của sinh viên tại khu vực ĐHQG TP.HCM, đặc biệt là tại các ký túc xá (KTX). Hiện nay, phần lớn giao dịch diễn ra tự phát qua mạng xã hội, dẫn đến nhiều rủi ro về chất lượng và tính minh bạch.
 
 ---
 
-## 2. Nghiên cứu 5 sản phẩm tương tự (Similar Products)
+# 2. Similar Products
 
-### 2.1. Facebook Groups (Cộng đồng KTX Khu A, Khu B...)
+## 2.1. Facebook Groups (Cộng đồng KTX Khu A, Khu B...)
 Đây là kênh phổ biến nhất hiện nay, hoạt động theo mô hình C2C (người dùng bán cho người dùng).
 * **Hạn chế:** Tính năng tìm kiếm và phân loại không được tối ưu cho việc đặt đồ ăn. Bài đăng trôi nhanh, thông tin phân mảnh.
 * **Vấn đề cốt lõi:** Các đánh giá tiêu cực thường bị chủ quán hoặc Admin xóa, dẫn đến thiếu khách quan.
 
-### 2.2. ShopeeFood / GrabFood
+## 2.2. ShopeeFood / GrabFood
 Nền tảng giao đồ ăn chuyên nghiệp hàng đầu Việt Nam.
 * **Hạn chế:** Yêu cầu quán phải có địa chỉ cụ thể và giấy tờ pháp lý. Các "bếp online" hoặc quán nhỏ trong KTX thường không thể tham gia.
 * **Vấn đề cốt lõi:** Phí sàn cao khiến giá thành không còn phù hợp với phân khúc sinh viên.
 
-### 2.3. BeFood (Ứng dụng Be)
+## 2.3. BeFood (Ứng dụng Be)
 Nền tảng tích hợp trong ứng dụng gọi xe, thường xuyên có mã giảm giá cho sinh viên.
 * **Hạn chế:** Danh mục quán ăn tại khu vực Làng Đại học còn nghèo nàn so với các đối thủ lớn.
 * **Vấn đề cốt lõi:** Chưa tối ưu hóa cho các địa điểm giao hàng đặc thù như cổng KTX hay các tòa nhà nội khu.
 
-### 2.4. Riviu (Nền tảng đánh giá địa điểm)
+## 2.4. Riviu (Nền tảng đánh giá địa điểm)
 Tập trung vào cộng đồng người dùng chia sẻ trải nghiệm ăn uống.
 * **Hạn chế:** Chủ yếu tập trung vào các quán ăn có thương hiệu hoặc vị trí mặt tiền.
 * **Vấn đề cốt lõi:** Không hỗ trợ quy trình đặt hàng trực tiếp, chỉ mang tính chất tham khảo thông tin.
 
-### 2.5. Zalo Groups (Nhóm cư dân tòa nhà/tầng)
+## 2.5. Zalo Groups (Nhóm cư dân tòa nhà/tầng)
 Các nhóm chat kín dùng để thông báo và đặt hàng nhanh.
 * **Hạn chế:** Chỉ tiếp cận được nhóm khách hàng rất nhỏ. Hoàn toàn không có tính năng tìm kiếm hay lưu trữ đánh giá.
 * **Vấn đề cốt lõi:** Dễ xảy ra tình trạng "Fake Bill" do giao dịch dựa trên sự tin tưởng cá nhân, khó truy cứu trách nhiệm.
 
 ---
 
-## 3. Bảng so sánh các giải pháp hiện hữu (Comparison Table)
+# 3. Comparison Table
 
 | Tiêu chí | Facebook Groups | ShopeeFood/Grab | Riviu | **DormBites (Đề xuất)** |
 | :--- | :---: | :---: | :---: | :---: |
@@ -46,7 +44,7 @@ Các nhóm chat kín dùng để thông báo và đặt hàng nhanh.
 
 ---
 
-## 4. Phân tích lỗ hổng và Cơ hội (Insights & Gaps)
+# 4. Insights & Gaps
 
 Dựa trên các "Pain Points" từ thực tế, chúng tôi xác định các cơ hội để ứng dụng tạo ra sự khác biệt:
 
@@ -57,7 +55,7 @@ Dựa trên các "Pain Points" từ thực tế, chúng tôi xác định các c
 
 ---
 
-## 5. Danh mục điều hướng (Navigation)
+# 5. Navigation
 
 * [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
 * [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
