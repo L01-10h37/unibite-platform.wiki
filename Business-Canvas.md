@@ -13,10 +13,10 @@ Dự án phát triển ứng dụng di động hỗ trợ sinh viên tại khu �
 --- 
 
 # 2. Navigation
-* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
-* [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
-* [MVP Features](https://github.com/L01-10h37/Assignment/wiki/T%C3%ADnh-n%C4%83ng-MVP)
-* [User Flows](https://github.com/L01-10h37/.github/wiki/User-Flows)
+* [Project Overview](https://github.com/L01-10h37/unibite-platform/wiki/Project-Overview)
+* [Market Research](https://github.com/L01-10h37/unibite-platform/wiki/Market-Research)
+* [MVP Features](https://github.com/L01-10h37/unibite-platform/wiki/MVP-Features)
+* [User Flows](https://github.com/L01-10h37/unibite-platform/wiki/User-Flows)
 
 ---
 *Cập nhật lần cuối: 05/03/2026*
