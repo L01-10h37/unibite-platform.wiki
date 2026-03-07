@@ -14,5 +14,4 @@ Campus food discovery and ordering app for students around VNU-HCM.
 
 ### Product
 - [MVP Features](MVP-Features)
-- [Impact Effort Matrix](Impact-Effort-Matrix)
 - [User Flows](User-Flows)
