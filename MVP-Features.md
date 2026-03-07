@@ -105,10 +105,10 @@ _**Why MVP: Tính năng quản lý đơn hàng giúp cửa hàng dễ dàng xử
 ---
 
 # 3. Navigation
-* [Project Overview](https://github.com/L01-10h37/Assignment/wiki/T%E1%BB%95ng-quan-d%E1%BB%B1-%C3%A1n)
-* [Market Research](https://github.com/L01-10h37/Assignment/wiki/Nghi%C3%AAn-c%E1%BB%A9u-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng)
-* [Business Canvas](https://github.com/L01-10h37/Assignment/wiki/M%C3%B4-h%C3%ACnh-kinh-doanh)
-* [User Flows](https://github.com/L01-10h37/Assignment/wiki/Lu%E1%BB%93ng-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
+* [Project Overview](https://github.com/L01-10h37/unibite-platform/wiki/Project-Overview)
+* [Market Research](https://github.com/L01-10h37/unibite-platform/wiki/Market-Research)
+* [Business Canvas](https://github.com/L01-10h37/unibite-platform/wiki/Business-Canvas)
+* [User Flows](https://github.com/L01-10h37/unibite-platform/wiki/User-Flows)
 
 --- 
 *Cập nhật lần cuối: 04/03/2026*
