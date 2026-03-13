@@ -34,7 +34,7 @@ Các nhóm chat kín dùng để thông báo và đặt hàng nhanh.
 
 # 3. Comparison Table
 
-| Tiêu chí | Facebook Groups | ShopeeFood/Grab | Riviu | **DormBites (Đề xuất)** |
+| Tiêu chí | Facebook Groups | ShopeeFood/Grab | Riviu | **UniBite(Đề xuất)** |
 | :--- | :---: | :---: | :---: | :---: |
 | **Tìm kiếm & Phân loại** | Kém | Tốt | Trung bình | **Tối ưu theo KTX** |
 | **Quán nội khu/Không địa chỉ** | Rất nhiều | Không hỗ trợ | Hạn chế | **Tập trung hỗ trợ** |
