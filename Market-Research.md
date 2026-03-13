@@ -34,13 +34,13 @@ Các nhóm chat kín dùng để thông báo và đặt hàng nhanh.
 
 # 3. Comparison Table
 
-| Tiêu chí | Facebook Groups | ShopeeFood/Grab | Riviu | **UniBite(Đề xuất)** |
+| Tiêu chí | Facebook Groups | ShopeeFood/Grab | Riviu | **UniBite** |
 | :--- | :---: | :---: | :---: | :---: |
 | **Tìm kiếm & Phân loại** | Kém | Tốt | Trung bình | **Tối ưu theo KTX** |
-| **Quán nội khu/Không địa chỉ** | Rất nhiều | Không hỗ trợ | Hạn chế | **Tập trung hỗ trợ** |
+| **Quán nội khu/Không địa chỉ** | Rất nhiều | Hạn chế | Hạn chế | **Tập trung hỗ trợ** |
 | **Minh bạch Review** | Thấp (Dễ bị xóa) | Trung bình | Cao | **Cao (Không thể xóa)** |
 | **An toàn thanh toán** | Thấp (Rủi ro Fake Bill) | Cao | Không hỗ trợ | **Cao (Xác thực đơn)** |
-| **Giá thành cho sinh viên** | Rẻ | Cao | N/A | **Rẻ (Tối ưu phí sàn)** |
+| **Giá thành cho sinh viên** | Rẻ | Cao | Không hỗ trợ | **Rẻ (Tối ưu phí sàn)** |
 
 ---
 
